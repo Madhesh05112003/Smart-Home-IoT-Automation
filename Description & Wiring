@@ -1,0 +1,16 @@
+(Description & Wiring)
+You cannot upload a Proteus file directly to GitHub's generic view, but you can upload a screenshot of it. Here is how you should design the circuit to take that screenshot.
+
+Components Required:
+
+Controller: ESP32 Development Board (DOIT DEVKIT V1)
+
+Actuator: 4-Channel 5V Relay Module (Active Low)
+
+Power: 5V Power Supply (USB or external)
+
+Wiring Connections: | ESP32 Pin | Relay Module Pin | Function | | :--- | :--- | :--- | | VIN (5V) | VCC | Power | | GND | GND | Ground | | GPIO 26 | IN1 | Light 1 Control | | GPIO 27 | IN2 | Light 2 Control | | GPIO 25 | IN3 | Fan Control | | GPIO 33 | IN4 | Socket Control |
+
+Diagram Concept for README: You can include a description like this in your README.md:
+
+The system uses an ESP32 microcontroller interfaced with a 4-channel relay module. GPIO pins 26, 27, 25, and 33 act as digital outputs to switch the relays, which in turn control high-voltage AC appliances.
